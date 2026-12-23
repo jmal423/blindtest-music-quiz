@@ -1,0 +1,12 @@
+sshDeploy.js
+node_modules/
+.next/
+.env
+*.local
+*.db
+backend/data.db-shm
+backend/data.db-wal
+.DS_Store
+unsloth_compiled_cache/
+ai-worker/songs_cache_export*.csv
+scratch/
